@@ -1,0 +1,23 @@
+#container{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 80px;
+    background-image: linear-gradient(to right,#addff5,#73c6d2);
+}
+th{
+        width: 300px;
+    padding: 1px;
+
+}
+.imgtag {
+        border-radius: 180px
+}
+
+.imagewithtext{
+
+    padding-top: 35px;
+}
+.action-link {
+    padding-top: 75px;
+}

@@ -1,0 +1,75 @@
+<!-- <!DOCTYPE html>
+<html>
+    <head>
+        <title> INTRODUCTION TO JAVA SCRIPT</title>
+    </head>
+    <style>
+        #container{
+            padding-top: 31px;
+            margin-left: 128px;
+            text-align: center;
+            
+        }
+
+    </style>
+    <body>
+        <div id="container">
+           
+            <h1 id="myChange">PRINTING THE VALUE OF X IN CONSOLE</h1>
+                <p class="para">this is my first paragraph</p>
+                <p2 class="para">this is my second paragraph</p2>
+                 <button type="submit">change</button>
+                 <input type="text" class="text" />
+
+                 <select name="selectInput" class="selectInput">
+                    <option value="nikunj">nikunj</option>
+                    <option value="umang">umang</option>
+                    <option value="sandip">sandip</option>
+                 </select>
+        </div>
+        
+        
+    </body>
+</html>
+
+            <SCRIPT src="first.js"></SCRIPT> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form class="mySubmit">
+        <label>name</label> 
+        <input class="name" type="text"><br>
+
+        <label>gender</label>
+        <select class="gender">
+            <option value="male">male</option>
+            <option value="female">female</option>
+            <option value="others">others</option>
+        </select><br> 
+
+        <label>Occupation</label><br>
+        <label>business</label>
+        <input class="occu" type="radio" name="abc" value="business">
+        <label>Job</label>
+        <input class="occu" type="radio" name="abc" value="job"><br>
+
+
+        <button type="submit">submit</button>
+    </form>
+    
+</body>
+</html>
+<script>
+    document.querySelector(".mySubmit").addEventListener("submit",function(e){
+        e.preventDefault();
+        var name=document.querySelector(".name").value;
+        var gender=document.querySelector(".gender").value;
+        var occu=document.querySelector(".occu:checked").value;
+        console.log("your form is submitted",name,gender,occu);
+    });
+</script>
